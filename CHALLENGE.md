@@ -109,3 +109,7 @@ submit once validation passes. [example_submission/model.onnx](example_submissio
 passes.
 
 Once your model is ready, submit it at https://galilai-group.github.io/stable-challenge-world-models/
+
+## Final code submission
+
+Please submit the corresponding code for your final submission at https://forms.gle/B7eqz8aJDgr6K3i66 
