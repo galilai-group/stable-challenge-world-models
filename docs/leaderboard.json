@@ -114,6 +114,19 @@
     },
     {
       "rank": 9,
+      "participant": "f99c4e1cbfbe7ed4",
+      "participant_id": "f99c4e1cbfbe7ed4",
+      "groups": [],
+      "score": 1.152214,
+      "metrics": {
+        "score": 1.152214
+      },
+      "status": "succeeded",
+      "submission_id": "b2997408318f8e3a1f9e219052d72dd7c36e8b40651fd583c4aee5c6b6137f55",
+      "submitted_at": "2026-12-02T03:56:45.322Z"
+    },
+    {
+      "rank": 10,
       "participant": "10ba68ab213621f5",
       "participant_id": "10ba68ab213621f5",
       "groups": [],
@@ -126,7 +139,7 @@
       "submitted_at": "2026-11-30T04:15:25.495Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "participant": "5f6b1f4a6544490e",
       "participant_id": "5f6b1f4a6544490e",
       "groups": [],
@@ -139,7 +152,7 @@
       "submitted_at": "2026-11-27T21:06:14.860Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "participant": "4fc876a8d547719a",
       "participant_id": "4fc876a8d547719a",
       "groups": [],
@@ -152,7 +165,7 @@
       "submitted_at": "2026-11-30T18:43:17.833Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "participant": "c61ebc7f154f657c",
       "participant_id": "c61ebc7f154f657c",
       "groups": [],
@@ -165,7 +178,7 @@
       "submitted_at": "2026-12-01T03:57:15.935Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "participant": "1eb09688a473bf36",
       "participant_id": "1eb09688a473bf36",
       "groups": [],
@@ -178,7 +191,7 @@
       "submitted_at": "2026-11-30T19:16:04.415Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "participant": "1cd3ee33c0f61dfa",
       "participant_id": "1cd3ee33c0f61dfa",
       "groups": [],
@@ -191,7 +204,7 @@
       "submitted_at": "2026-12-01T04:00:33.636Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "participant": "1b13e35ed76fbf9f",
       "participant_id": "1b13e35ed76fbf9f",
       "groups": [],
@@ -204,7 +217,7 @@
       "submitted_at": "2026-11-30T18:36:22.072Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "participant": "8d93bc94094d25a2",
       "participant_id": "8d93bc94094d25a2",
       "groups": [],
@@ -217,7 +230,7 @@
       "submitted_at": "2026-12-01T04:12:02.384Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "participant": "fe4a2a6b9b587f50",
       "participant_id": "fe4a2a6b9b587f50",
       "groups": [],
@@ -230,7 +243,7 @@
       "submitted_at": "2026-12-01T04:27:44.119Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "participant": "79fca0344016ef15",
       "participant_id": "79fca0344016ef15",
       "groups": [],
@@ -243,7 +256,7 @@
       "submitted_at": "2026-11-30T04:05:27.783Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "participant": "5e8a6668c9eee272",
       "participant_id": "5e8a6668c9eee272",
       "groups": [],
@@ -256,7 +269,7 @@
       "submitted_at": "2026-11-23T18:16:27.421Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "participant": "7165099bc13c2408",
       "participant_id": "7165099bc13c2408",
       "groups": [],
@@ -269,7 +282,7 @@
       "submitted_at": "2026-11-30T06:21:15.578Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "participant": "431c18a08461d450",
       "participant_id": "431c18a08461d450",
       "groups": [],
@@ -280,19 +293,6 @@
       "status": "succeeded",
       "submission_id": "3e2bc599bcb4fd9958a5e296ede8cd41a6143569899962ec5f145a846ac015ca",
       "submitted_at": "2026-11-19T16:23:18.243Z"
-    },
-    {
-      "rank": 22,
-      "participant": "f99c4e1cbfbe7ed4",
-      "participant_id": "f99c4e1cbfbe7ed4",
-      "groups": [],
-      "score": 1.042533,
-      "metrics": {
-        "score": 1.042533
-      },
-      "status": "succeeded",
-      "submission_id": "0e32a154baa0127c014a4110b1755dadaf44d0ece8a56d9c6fd1a013299f9749",
-      "submitted_at": "2026-11-29T06:06:57.444Z"
     },
     {
       "rank": 23,
@@ -529,6 +529,6 @@
       "submitted_at": "2026-11-29T16:08:38.114Z"
     }
   ],
-  "revision": 29,
-  "updated_at": "2026-12-02T03:00:41.781Z"
+  "revision": 30,
+  "updated_at": "2026-12-03T03:01:13.076Z"
 }
