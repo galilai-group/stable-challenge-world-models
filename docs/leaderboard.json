@@ -88,6 +88,19 @@
     },
     {
       "rank": 7,
+      "participant": "44cdb9b226776480",
+      "participant_id": "44cdb9b226776480",
+      "groups": [],
+      "score": 1.201155,
+      "metrics": {
+        "score": 1.201155
+      },
+      "status": "succeeded",
+      "submission_id": "58ccc7ccb7abf965b4b27a84c7bfde0a23896e2cf05907dda0777ecb45023c06",
+      "submitted_at": "2026-12-05T04:46:25.089Z"
+    },
+    {
+      "rank": 8,
       "participant": "1e6a00c0a9f00c2b",
       "participant_id": "1e6a00c0a9f00c2b",
       "groups": [],
@@ -98,19 +111,6 @@
       "status": "succeeded",
       "submission_id": "f78c458578e2b64266d0a844e81a1db8bcdc6a131265022bc8195464ad822b8d",
       "submitted_at": "2026-12-04T21:58:15.454Z"
-    },
-    {
-      "rank": 8,
-      "participant": "44cdb9b226776480",
-      "participant_id": "44cdb9b226776480",
-      "groups": [],
-      "score": 1.158235,
-      "metrics": {
-        "score": 1.158235
-      },
-      "status": "succeeded",
-      "submission_id": "c6364d5c10848391f2cdd9e6e086df8544334bb303f1e2e7970db460908497f5",
-      "submitted_at": "2026-11-28T19:10:09.231Z"
     },
     {
       "rank": 9,
@@ -528,6 +528,6 @@
       "logs": "The model is too slow: the evaluation's 33,792 samples would take ~8.6 min on the evaluation machine (CPU), over the 7 min limit. Use a smaller or faster model."
     }
   ],
-  "revision": 37,
-  "updated_at": "2026-12-05T04:42:08.350Z"
+  "revision": 38,
+  "updated_at": "2026-12-05T05:50:17.888Z"
 }
