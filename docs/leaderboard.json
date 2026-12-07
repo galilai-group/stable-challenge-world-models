@@ -244,6 +244,19 @@
     },
     {
       "rank": 19,
+      "participant": "3c6b0e286eeae255",
+      "participant_id": "3c6b0e286eeae255",
+      "groups": [],
+      "score": 1.09895,
+      "metrics": {
+        "score": 1.09895
+      },
+      "status": "succeeded",
+      "submission_id": "d2c353f21e7ccadefeba6a51723d382c107a132b62574753c190d2b28d5dd9ca",
+      "submitted_at": "2026-12-07T02:39:31.624Z"
+    },
+    {
+      "rank": 20,
       "participant": "79fca0344016ef15",
       "participant_id": "79fca0344016ef15",
       "groups": [],
@@ -256,7 +269,7 @@
       "submitted_at": "2026-11-30T04:05:27.783Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "participant": "5e8a6668c9eee272",
       "participant_id": "5e8a6668c9eee272",
       "groups": [],
@@ -269,7 +282,7 @@
       "submitted_at": "2026-11-23T18:16:27.421Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "participant": "7165099bc13c2408",
       "participant_id": "7165099bc13c2408",
       "groups": [],
@@ -282,7 +295,7 @@
       "submitted_at": "2026-11-30T06:21:15.578Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "participant": "431c18a08461d450",
       "participant_id": "431c18a08461d450",
       "groups": [],
@@ -295,7 +308,7 @@
       "submitted_at": "2026-11-19T16:23:18.243Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "participant": "cc67db7fd895214a",
       "participant_id": "cc67db7fd895214a",
       "groups": [],
@@ -308,7 +321,7 @@
       "submitted_at": "2026-11-19T03:54:14.548Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "participant": "853b54c19e7e1f13",
       "participant_id": "853b54c19e7e1f13",
       "groups": [],
@@ -321,7 +334,7 @@
       "submitted_at": "2026-11-25T08:16:43.265Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "participant": "d52ad599e8c9e8e2",
       "participant_id": "d52ad599e8c9e8e2",
       "groups": [],
@@ -334,7 +347,7 @@
       "submitted_at": "2026-12-04T22:56:12.635Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "participant": "ffa301f159163953",
       "participant_id": "ffa301f159163953",
       "groups": [],
@@ -347,7 +360,7 @@
       "submitted_at": "2026-11-30T04:09:55.114Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "participant": "66e6786978cc9d80",
       "participant_id": "66e6786978cc9d80",
       "groups": [],
@@ -360,7 +373,7 @@
       "submitted_at": "2026-11-13T00:03:11.652Z"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "participant": "7a8327756083e7c3",
       "participant_id": "7a8327756083e7c3",
       "groups": [],
@@ -371,19 +384,6 @@
       "status": "succeeded",
       "submission_id": "363b46e84bd33de4947d76dcc5381fad2290508933f3f803ae91cda6a64a90c3",
       "submitted_at": "2026-11-30T04:17:18.811Z"
-    },
-    {
-      "rank": 29,
-      "participant": "3c6b0e286eeae255",
-      "participant_id": "3c6b0e286eeae255",
-      "groups": [],
-      "score": 0.995813,
-      "metrics": {
-        "score": 0.995813
-      },
-      "status": "succeeded",
-      "submission_id": "ff350a80740da1afeb02a0fcdbd17d54028ab791446a1d2f99619b08e1a6c35e",
-      "submitted_at": "2026-12-05T19:03:17.793Z"
     },
     {
       "rank": 30,
@@ -528,6 +528,6 @@
       "logs": "The model is too slow: the evaluation's 33,792 samples would take ~8.6 min on the evaluation machine (CPU), over the 7 min limit. Use a smaller or faster model."
     }
   ],
-  "revision": 40,
-  "updated_at": "2026-12-06T04:37:31.641Z"
+  "revision": 41,
+  "updated_at": "2026-12-07T03:02:27.303Z"
 }
