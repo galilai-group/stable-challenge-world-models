@@ -528,6 +528,6 @@
       "logs": "The model is too slow: the evaluation's 33,792 samples would take ~8.6 min on the evaluation machine (CPU), over the 7 min limit. Use a smaller or faster model."
     }
   ],
-  "revision": 43,
-  "updated_at": "2026-12-08T03:03:16.695Z"
+  "revision": 44,
+  "updated_at": "2026-12-08T04:31:34.229Z"
 }

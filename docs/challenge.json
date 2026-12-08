@@ -7,7 +7,7 @@
   "evaluator_version": "eval-cc1c6a2437d4e2e1dc985260c97c2df5",
   "closes_at": null,
   "anonymous": true,
-  "accepting_submissions": true,
+  "accepting_submissions": false,
   "max_bytes": 20971520,
   "daily_limit": 100,
   "repository": "galilai-group/stable-challenge-world-models",
